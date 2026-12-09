@@ -56,6 +56,13 @@ pipeline {
                 }
             }
         }
+        stage('Deploy') {
+            steps {
+                bat 'docker rm -f employee-cicd-container 2>NUL || exit /b 0'
+
+                bat 'docker run -d -p 8082:8080 --name employee-cicd-container sanketpatil2026/employee-cicd:%BUILD_NUMBER%'
+            }
+        }
 
     }
 
