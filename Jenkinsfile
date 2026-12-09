@@ -6,7 +6,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                echo 'Source code checkout stage'
+                checkout scm
             }
         }
 
