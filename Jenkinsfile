@@ -30,4 +30,31 @@ pipeline {
         }
 
     }
+
+
+
+
+
+
+
+
+
+
+
+
+    post {
+
+        success {
+            echo 'Pipeline executed successfully!'
+        }
+
+        failure {
+            echo 'Pipeline execution failed!'
+        }
+
+        always {
+            echo 'Pipeline execution completed.'
+        }
+
+    }
 }
