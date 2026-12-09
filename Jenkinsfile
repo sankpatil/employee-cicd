@@ -12,7 +12,7 @@ pipeline {
 
         stage('Build') {
             steps {
-                echo 'Maven build stage'
+               bat 'mvn clean package'
             }
         }
 
