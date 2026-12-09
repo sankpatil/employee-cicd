@@ -12,7 +12,7 @@ pipeline {
 
         stage('Build') {
             steps {
-               bat 'mvn clean ackage'
+               bat 'mvn clean package'
             }
         }
 
