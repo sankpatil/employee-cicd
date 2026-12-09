@@ -35,6 +35,13 @@ pipeline {
             }
         }
 
+        stage('Docker Tag') {
+            steps {
+                bat 'docker tag employee-cicd sanketpatil2026/employee-cicd:%BUILD_NUMBER%'
+                bat 'docker tag employee-cicd sanketpatil2026/employee-cicd:latest'
+            }
+        }
+
     }
 
 
